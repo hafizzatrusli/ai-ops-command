@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-07-12T06:50:00Z",
+  "fleet": [
+    {"name":"Claude Opus 4.8","provider":"Anthropic","region":"US","tier":"frontier","cost_per_m_input":15.0,"description":"Enterprise architecture, planning, code review"},
+    {"name":"Claude Fable 5","provider":"Anthropic","region":"US","tier":"frontier","cost_per_m_input":12.0,"description":"Creative UI/UX, copywriting, strategy"},
+    {"name":"GPT-5.6","provider":"OpenAI","region":"US","tier":"frontier","cost_per_m_input":10.0,"description":"General frontend, backend, data analysis"},
+    {"name":"Grok 4.5","provider":"x.AI","region":"US","tier":"frontier","cost_per_m_input":8.0,"description":"Real-time market data, news, X analysis"},
+    {"name":"Nemotron 3 Super","provider":"NVIDIA","region":"US","tier":"workhorse","cost_per_m_input":4.0,"description":"Reasoning math, logic, optimisation"},
+    {"name":"DeepSeek V4 Pro","provider":"DeepSeek","region":"CN","tier":"workhorse","cost_per_m_input":1.74,"description":"Workhorse research, coding, analysis"},
+    {"name":"DeepSeek V4 Flash","provider":"DeepSeek","region":"CN","tier":"workhorse","cost_per_m_input":0.14,"description":"Fast cheap everyday work"},
+    {"name":"GLM 5.2","provider":"Zhipu AI","region":"CN","tier":"light","cost_per_m_input":0.5,"description":"Light tasks data entry, formatting, translation"},
+    {"name":"Kimi K2","provider":"Moonshot AI","region":"CN","tier":"light","cost_per_m_input":0.6,"description":"Research long context, document analysis"},
+    {"name":"Gemma 4 12B","provider":"Local","region":"Local","tier":"local","cost_per_m_input":0.0,"description":"Sensitive data local-only, zero cost"},
+    {"name":"Hermes Agent","provider":"Local","region":"Local","tier":"local","cost_per_m_input":0.0,"description":"Orchestrator routing, CI/CD, automation"}
+  ],
+  "stats":{"active_agents":11,"total_requests":4,"success_rate":"99.97","avg_latency_ms":247,"tokens_today":8590,"cost_today":0.05},
+  "pipelines":[
+    {"task":"full stack trading dashboard","stages":[
+      {"stage":"planning","model":"Claude Opus 4.8"},
+      {"stage":"frontend","model":"DeepSeek V4 Pro"},
+      {"stage":"backend","model":"DeepSeek V4 Pro"},
+      {"stage":"review","model":"Claude Opus 4.8"},
+      {"stage":"deploy","model":"DeepSeek V4 Pro"}
+    ]},
+    {"task":"crypto tracking mobile app","stages":[
+      {"stage":"planning","model":"Claude Opus 4.8"},
+      {"stage":"frontend","model":"DeepSeek V4 Pro"},
+      {"stage":"backend","model":"DeepSeek V4 Pro"},
+      {"stage":"review","model":"Claude Opus 4.8"},
+      {"stage":"deploy","model":"DeepSeek V4 Pro"}
+    ]}
+  ]
+}

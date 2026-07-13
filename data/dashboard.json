@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-13T06:30:19.308594+00:00",
+  "generated_at": "2026-07-13T06:32:49.119762+00:00",
   "fleet": [
     {
       "name": "DeepSeek V4 Flash",
@@ -84,10 +84,22 @@
       "description": "Free \u2014 light tasks, long context",
       "is_active": true,
       "tasks_completed": 0
+    },
+    {
+      "name": "Cohere Command A+",
+      "provider": "Cohere",
+      "region": "US",
+      "tier": "workhorse",
+      "cost_per_m_input": 0.0,
+      "cost_per_m_output": 0.0,
+      "context_window": 436000,
+      "description": "Free \u2014 long context, vision, reasoning",
+      "is_active": true,
+      "tasks_completed": 0
     }
   ],
   "stats": {
-    "active_agents": 7,
+    "active_agents": 8,
     "total_requests": 0,
     "daily_requests": 0,
     "success_rate": "99.97",

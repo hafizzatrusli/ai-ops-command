@@ -1,78 +1,6 @@
 {
-  "generated_at": "2026-07-13T06:07:20.893380+00:00",
+  "generated_at": "2026-07-13T06:11:39.237279+00:00",
   "fleet": [
-    {
-      "name": "Claude Opus 4.8",
-      "provider": "Anthropic",
-      "region": "US",
-      "tier": "frontier",
-      "cost_per_m_input": 15.0,
-      "cost_per_m_output": 75.0,
-      "context_window": 200000,
-      "description": "Enterprise \u2014 architecture, planning, code review",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "Claude Fable 5",
-      "provider": "Anthropic",
-      "region": "US",
-      "tier": "frontier",
-      "cost_per_m_input": 12.0,
-      "cost_per_m_output": 60.0,
-      "context_window": 200000,
-      "description": "Creative \u2014 UI/UX, copywriting, strategy",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "GPT-5.6",
-      "provider": "OpenAI",
-      "region": "US",
-      "tier": "frontier",
-      "cost_per_m_input": 10.0,
-      "cost_per_m_output": 40.0,
-      "context_window": 131072,
-      "description": "General \u2014 frontend, backend, data analysis",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "Grok 4.5",
-      "provider": "x.AI",
-      "region": "US",
-      "tier": "frontier",
-      "cost_per_m_input": 8.0,
-      "cost_per_m_output": 32.0,
-      "context_window": 131072,
-      "description": "Real-time \u2014 market data, news, X analysis",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "Nemotron 3 Super",
-      "provider": "NVIDIA",
-      "region": "US",
-      "tier": "workhorse",
-      "cost_per_m_input": 4.0,
-      "cost_per_m_output": 16.0,
-      "context_window": 131072,
-      "description": "Reasoning \u2014 math, logic, optimisation",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "DeepSeek V4 Pro",
-      "provider": "DeepSeek",
-      "region": "CN",
-      "tier": "workhorse",
-      "cost_per_m_input": 1.74,
-      "cost_per_m_output": 7.76,
-      "context_window": 1000000,
-      "description": "Workhorse \u2014 research, coding, analysis",
-      "is_active": true,
-      "tasks_completed": 0
-    },
     {
       "name": "DeepSeek V4 Flash",
       "provider": "DeepSeek",
@@ -82,42 +10,6 @@
       "cost_per_m_output": 0.56,
       "context_window": 1000000,
       "description": "Fast & cheap \u2014 everyday work",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "GLM 5.2",
-      "provider": "Zhipu AI",
-      "region": "CN",
-      "tier": "light",
-      "cost_per_m_input": 0.5,
-      "cost_per_m_output": 2.0,
-      "context_window": 131072,
-      "description": "Light tasks \u2014 data entry, formatting, translation",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "Kimi K2",
-      "provider": "Moonshot AI",
-      "region": "CN",
-      "tier": "light",
-      "cost_per_m_input": 0.6,
-      "cost_per_m_output": 2.4,
-      "context_window": 131072,
-      "description": "Research \u2014 long context, document analysis",
-      "is_active": true,
-      "tasks_completed": 0
-    },
-    {
-      "name": "Gemma 4 12B",
-      "provider": "Local",
-      "region": "Local",
-      "tier": "local",
-      "cost_per_m_input": 0.0,
-      "cost_per_m_output": 0.0,
-      "context_window": 8192,
-      "description": "Sensitive data \u2014 local-only, zero cost",
       "is_active": true,
       "tasks_completed": 0
     },
@@ -171,7 +63,7 @@
     }
   ],
   "stats": {
-    "active_agents": 14,
+    "active_agents": 5,
     "total_requests": 0,
     "daily_requests": 0,
     "success_rate": "99.97",
@@ -190,46 +82,46 @@
         {
           "stage": "planning",
           "display": "\ud83d\udccb Planning & Architecture",
-          "model": "Claude Opus 4.8",
-          "provider": "Anthropic",
-          "region": "US",
-          "cost_per_m_input": 15.0,
+          "model": "Qwen3 4B-Agent",
+          "provider": "Local",
+          "region": "Local",
+          "cost_per_m_input": 0.0,
           "description": "System design, architecture, tech stack decisions"
         },
         {
           "stage": "frontend",
           "display": "\ud83c\udfa8 Frontend Development",
-          "model": "DeepSeek V4 Pro",
-          "provider": "DeepSeek",
-          "region": "CN",
-          "cost_per_m_input": 1.74,
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
+          "region": "US",
+          "cost_per_m_input": 0.0,
           "description": "UI components, client-side logic, API integration"
         },
         {
           "stage": "backend",
           "display": "\u2699\ufe0f Backend Development",
-          "model": "DeepSeek V4 Pro",
-          "provider": "DeepSeek",
-          "region": "CN",
-          "cost_per_m_input": 1.74,
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
+          "region": "US",
+          "cost_per_m_input": 0.0,
           "description": "Server logic, database, authentication, API endpoints"
         },
         {
           "stage": "review",
           "display": "\ud83d\udd0d Code Review & QA",
-          "model": "Claude Opus 4.8",
-          "provider": "Anthropic",
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
           "region": "US",
-          "cost_per_m_input": 15.0,
+          "cost_per_m_input": 0.0,
           "description": "Security audit, code quality, performance review"
         },
         {
           "stage": "deploy",
           "display": "\ud83d\ude80 Deployment & CI/CD",
-          "model": "DeepSeek V4 Pro",
-          "provider": "DeepSeek",
-          "region": "CN",
-          "cost_per_m_input": 1.74,
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
+          "region": "US",
+          "cost_per_m_input": 0.0,
           "description": "Build, test, deploy pipeline configuration"
         }
       ]
@@ -240,46 +132,46 @@
         {
           "stage": "planning",
           "display": "\ud83d\udccb Planning & Architecture",
-          "model": "Claude Opus 4.8",
-          "provider": "Anthropic",
-          "region": "US",
-          "cost_per_m_input": 15.0,
+          "model": "Qwen3 4B-Agent",
+          "provider": "Local",
+          "region": "Local",
+          "cost_per_m_input": 0.0,
           "description": "System design, architecture, tech stack decisions"
         },
         {
           "stage": "frontend",
           "display": "\ud83c\udfa8 Frontend Development",
-          "model": "DeepSeek V4 Pro",
-          "provider": "DeepSeek",
-          "region": "CN",
-          "cost_per_m_input": 1.74,
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
+          "region": "US",
+          "cost_per_m_input": 0.0,
           "description": "UI components, client-side logic, API integration"
         },
         {
           "stage": "backend",
           "display": "\u2699\ufe0f Backend Development",
-          "model": "DeepSeek V4 Pro",
-          "provider": "DeepSeek",
-          "region": "CN",
-          "cost_per_m_input": 1.74,
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
+          "region": "US",
+          "cost_per_m_input": 0.0,
           "description": "Server logic, database, authentication, API endpoints"
         },
         {
           "stage": "review",
           "display": "\ud83d\udd0d Code Review & QA",
-          "model": "Claude Opus 4.8",
-          "provider": "Anthropic",
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
           "region": "US",
-          "cost_per_m_input": 15.0,
+          "cost_per_m_input": 0.0,
           "description": "Security audit, code quality, performance review"
         },
         {
           "stage": "deploy",
           "display": "\ud83d\ude80 Deployment & CI/CD",
-          "model": "DeepSeek V4 Pro",
-          "provider": "DeepSeek",
-          "region": "CN",
-          "cost_per_m_input": 1.74,
+          "model": "Gemini 2.5 Flash",
+          "provider": "Google",
+          "region": "US",
+          "cost_per_m_input": 0.0,
           "description": "Build, test, deploy pipeline configuration"
         }
       ]
